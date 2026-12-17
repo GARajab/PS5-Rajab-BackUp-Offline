@@ -1,7 +1,7 @@
 <h1 align="center">Back Up Of PS5 Y2JB Autoloader Offline Version</h1>
 
 &nbsp;
-<p align="center">Lite BackUp 32 MB contaning only Y2JB Autoloader Offline + Payload Manager + Nano DNS + Kstuff ng Only.<br>Supports PS5 firmwares 7.00-13.60</p>
+<p align="center">BackUp contaning only Y2JB Autoloader Offline + Payload Manager + Nano DNS + Kstuff ng Only.<br>Supports PS5 firmwares 7.00-13.60</p>
 
 
 
